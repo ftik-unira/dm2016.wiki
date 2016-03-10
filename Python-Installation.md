@@ -9,7 +9,7 @@ The IPython notebook runs in the browser, and works best in Google Chrome. You p
 
 The Anaconda Python distribution is an easily-installable bundle of Python and many of the libraries used throughout this class. Unless you have a good reason not to, we recommend that you use Anaconda.
 
-## Alternative Method: Canopy
+## Alternative Method: [Canopy](https://store.enthought.com/downloads/)
 
 There is always this misconception that Canopy is "the editor" or "IDE" as some people call it, but "its not", its still the distribution. The editor comes free with the distribution, you may or may not use it. Your favorite editors will still be able to use the distribution and its packages. 
 
